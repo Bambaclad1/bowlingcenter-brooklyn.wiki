@@ -10,7 +10,8 @@
 * Test data in de website zetten
 * We moeten de hosting en het domein van de website regelen
 
-#### We moeten ons aanhouden aan de eisen van de AVG en de OWASP top 10
+**We moeten ons aanhouden aan de eisen van de AVG en de OWASP top 10**
+
 # feiten over het bowlingcentrum
 * acht banen
 * twee voorzien van automatische hekjes (kinderbanen)
