@@ -1,5 +1,1 @@
-Woensdag 14-1-2026  
-_2nd Scrum_  
-Raman:   
-Morat:  
-Johnsen:  
+Zie google docs: https://docs.google.com/document/d/1kFDkx1KPHgVg3WT37yAzizbdKUPl0qPw8Xi987s7V0Y/edit?usp=sharing
