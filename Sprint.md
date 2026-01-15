@@ -1,7 +1,7 @@
 # Sprints
-* Sprint 1:
-* Sprint 2:
-* Sprint 3:
-* Sprint 4:
-* Sprint 5:
-* Sprint 6:
+* Sprint 1: Wensen/Eisen, Planning/Ontwerp Sprint
+* Sprint 2: Realiserings Sprint
+* Sprint 3: Testen Sprint
+* Sprint 4: Verbetervoorstellingen Sprint
+* Sprint 5: Overleggings Sprint
+* Sprint 6: Presentatie Sprint
