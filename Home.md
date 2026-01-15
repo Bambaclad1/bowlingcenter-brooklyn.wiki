@@ -1,1 +1,1 @@
-Welcome to the bowlingcenter-brooklyn wiki!
+Welkom in de Wiki, gebruik de sidebar rechts van je om door de docs te navigeren -->
